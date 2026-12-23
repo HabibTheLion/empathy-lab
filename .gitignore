@@ -1,0 +1,12 @@
+node_modules/
+dist/
+output/
+tmp/
+doc/
+docs/history/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

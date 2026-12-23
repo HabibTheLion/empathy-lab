@@ -1,0 +1,153 @@
+/* Figma 53:1566 — end of the fictional travel booking test, 1440 × 962. */
+@font-face {
+  font-family: 'Review Poppins';
+  src: url('../../assets/fonts/Poppins-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Review Poppins';
+  src: url('../../assets/fonts/Poppins-Bold.ttf') format('truetype');
+  font-weight: 700 800;
+  font-style: normal;
+  font-display: swap;
+}
+body.travel-review-mode {
+  margin: 0;
+  background: #f7f7f7;
+  color: #2c3b42;
+  font-family: 'Review Poppins', Arial, sans-serif;
+}
+.tv-confirmation {
+  min-height: 962px;
+  min-height: max(962px, 100svh);
+  padding: 22px 24px 98px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+.tv-window {
+  display: block;
+  width: 446px;
+  height: 612px;
+  max-width: 100%;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.tv-confirmation h1 {
+  margin: -32px 0 4px;
+  font-size: 32px;
+  line-height: 56px;
+  font-weight: 800;
+  color: #001447;
+  position: relative;
+}
+.tv-confirmation > p {
+  max-width: 750px;
+  min-height: 119px;
+  margin: 0;
+  font-size: 23px;
+  line-height: 50px;
+  padding-top: 0;
+}
+.tv-exit {
+  display: grid;
+  place-items: center;
+  width: 321px;
+  min-height: 63px;
+  max-width: 100%;
+  margin-top: 20px;
+  background: #128085;
+  color: #fff;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.tv-exit:hover {
+  background: #116d70;
+}
+.tv-exit:focus-visible {
+  outline: 3px solid #001447;
+  outline-offset: 5px;
+}
+.tv-celebration {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 20;
+}
+.tv-celebration img {
+  position: absolute;
+  top: 0;
+  left: 5.5%;
+  width: 89%;
+  height: auto;
+  animation: tv-confetti-fall 3.8s linear both;
+  will-change: transform;
+}
+.tv-celebration img:last-child {
+  animation-delay: 0.6s;
+  left: 3%;
+  width: 92%;
+}
+@keyframes tv-confetti-fall {
+  0% {
+    transform: translate3d(0, calc(-100% - 20px), 0);
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(0, calc(100vh + 40px), 0);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tv-celebration {
+    display: none;
+  }
+  .tv-celebration img {
+    animation: none;
+  }
+}
+@media (max-width: 800px) {
+  .tv-confirmation {
+    min-height: 100svh;
+    padding: 20px 20px 48px;
+  }
+  .tv-window {
+    width: min(446px, 85vw);
+    height: auto;
+  }
+  .tv-confirmation h1 {
+    font-size: clamp(23px, 4vw, 32px);
+    line-height: 1.5;
+    margin: -20px 0 16px;
+  }
+  .tv-confirmation > p {
+    min-height: 0;
+    max-width: 600px;
+    font-size: 18px;
+    line-height: 1.8;
+  }
+  .tv-exit {
+    margin-top: 32px;
+    font-size: 16px;
+    min-height: 56px;
+  }
+}
+@media (forced-colors: active) {
+  .tv-exit {
+    border: 2px solid ButtonText;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "a11y-empathy-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static accessibility workshop experiences",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node serve.mjs",
+    "start": "node serve.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/test.mjs",
+    "build": "node scripts/build.mjs",
+    "format": "prettier --write index.html serve.mjs src styles scripts tests docs config README.md START-HERE.md KIRO.md package.json .github",
+    "format:check": "prettier --check index.html serve.mjs src styles scripts tests docs config README.md START-HERE.md KIRO.md package.json .github"
+  },
+  "devDependencies": {
+    "prettier": "3.10.3"
+  }
+}

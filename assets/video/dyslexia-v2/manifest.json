@@ -1,0 +1,63 @@
+{
+  "duration": 45,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "language": "en-US",
+  "voice": "en-US-AvaMultilingualNeural",
+  "voiceLabel": "Ava neural voice, also used for Jennifer Mitchell in ExCom",
+  "cloudServices": true,
+  "watermark": false,
+  "burnedCaptions": true,
+  "captionTrack": "captions.en.vtt",
+  "audioScenes": [
+    {
+      "scene": 0,
+      "speechSeconds": 6.324333333333334,
+      "speed": 0.8769160104986877
+    },
+    {
+      "scene": 1,
+      "speechSeconds": 6.323875,
+      "speed": 0.8632808398950131
+    },
+    {
+      "scene": 2,
+      "speechSeconds": 6.328666666666667,
+      "speed": 0.9995538057742782
+    },
+    {
+      "scene": 3,
+      "speechSeconds": 10.327583333333333,
+      "speed": 0.9559581320450886
+    },
+    {
+      "scene": 4,
+      "speechSeconds": 5.332041666666667,
+      "speed": 1.202842679127726
+    },
+    {
+      "scene": 5,
+      "speechSeconds": 6.332291666666666,
+      "speed": 1.2598490813648293
+    }
+  ],
+  "sources": [
+    {
+      "label": "NHS - Dyslexia in children",
+      "url": "https://www.nhs.uk/conditions/dyslexia-in-children/"
+    },
+    {
+      "label": "NHS - Dyslexia in adults",
+      "url": "https://www.nhs.uk/conditions/dyslexia-in-adults/"
+    },
+    {
+      "label": "Yang et al. (2022) - prevalence in primary-school children",
+      "url": "https://doi.org/10.3390/brainsci12020240"
+    },
+    {
+      "label": "FFDys - French estimates",
+      "url": "https://www.ffdys.com/troubles-dys/"
+    }
+  ]
+}

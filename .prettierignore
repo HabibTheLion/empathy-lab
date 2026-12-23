@@ -1,0 +1,8 @@
+assets/
+downloads/
+doc/
+docs/history/
+output/
+tmp/
+dist/
+node_modules/

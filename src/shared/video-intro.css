@@ -1,0 +1,128 @@
+.ev-intro {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 44px 28px 64px;
+  color: #102e4d;
+}
+.ev-intro h1 {
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.2;
+  margin: 8px 0 16px;
+}
+.ev-lead {
+  font-size: 19px;
+  line-height: 1.6;
+  max-width: 80ch;
+  margin-bottom: 28px;
+}
+.ev-edition {
+  align-self: center;
+  font-weight: 650;
+  color: #102e4d;
+}
+.ev-player {
+  background: #0053af;
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 16/9;
+}
+.ev-player video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.ev-player video:focus-visible {
+  outline: 4px solid #ffbf47;
+  outline-offset: -5px;
+}
+.ev-caption-note,
+.ev-skip-note {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #425974;
+}
+.ev-actions {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+.ev-intro a {
+  color: #0053af;
+  text-underline-offset: 3px;
+}
+.ev-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  font-weight: 650;
+}
+.ev-actions .ev-start {
+  background: #0053af;
+  color: #fff;
+  border-radius: 7px;
+  text-decoration: none;
+  padding: 12px 22px;
+  margin-left: auto;
+  align-self: flex-end;
+  flex-shrink: 0;
+  justify-content: center;
+}
+.ev-actions .ev-start:hover {
+  background: #003e85;
+}
+.ev-intro a:focus-visible,
+.ev-details summary:focus-visible {
+  outline: 3px solid #0053af;
+  outline-offset: 4px;
+}
+.ev-details {
+  border-top: 1px solid #b9cadd;
+  padding: 16px 0;
+  line-height: 1.7;
+}
+.ev-details summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: list-item;
+  align-content: center;
+  font-weight: 700;
+}
+.ev-details section,
+.ev-details > p,
+.ev-details > ul {
+  max-width: 80ch;
+}
+.ev-details h2 {
+  font-size: 19px;
+  margin: 20px 0 8px;
+}
+.ev-details p {
+  margin: 8px 0 16px;
+}
+.ev-details li {
+  margin: 12px 0;
+}
+@media (max-width: 650px) {
+  .ev-intro {
+    padding: 28px 16px 40px;
+  }
+  .ev-lead {
+    font-size: 17px;
+  }
+  .ev-actions .ev-pdf {
+    flex-basis: 100%;
+  }
+  .ev-actions .ev-start {
+    max-width: 100%;
+  }
+  .ev-caption-note {
+    font-size: 12px;
+  }
+  .ev-player {
+    border-radius: 8px;
+  }
+}

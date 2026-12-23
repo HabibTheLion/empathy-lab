@@ -1,0 +1,280 @@
+{
+  "duration": 329.868,
+  "sampleRate": 24000,
+  "channels": 1,
+  "language": "en-US",
+  "synthetic": true,
+  "generator": "Microsoft Edge neural TTS via edge-tts 7.3.1",
+  "voices": {
+    "chair": "en-US-AvaMultilingualNeural",
+    "finance": "en-US-AndrewMultilingualNeural",
+    "operations": "en-US-EmmaMultilingualNeural",
+    "legal": "en-US-BrianMultilingualNeural"
+  },
+  "interventions": 14,
+  "announcementPolicy": "Name and role only at each speaker's first speaking turn. Later interventions retain the same voice without another introduction.",
+  "normalization": "Per intervention -20 LUFS, -3 dBTP; common final peak cap -3 dBFS",
+  "peakBefore": 23224,
+  "gain": 1,
+  "audio": "meeting-en-us.mp3",
+  "chapters": [
+    {
+      "speaker": "Jennifer Mitchell",
+      "speakerId": "chair",
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "+0%",
+      "sourceHash": "8681bc1e207d9a00f31a96e637b2570207407cbdb5782faa6a23e37371d720c9",
+      "announcement": "Jennifer Mitchell, chief executive officer.",
+      "criteria": [],
+      "start": 0.0,
+      "end": 48.816
+    },
+    {
+      "speaker": "David Carter",
+      "speakerId": "finance",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "-2%",
+      "sourceHash": "1fa1ba0e3329832828b7ea6b693da283cf6f24d5fb78d30573b61f2d2dab5666",
+      "announcement": "David Carter, chief financial officer.",
+      "criteria": [
+        1
+      ],
+      "start": 49.266,
+      "end": 71.322
+    },
+    {
+      "speaker": "Jennifer Mitchell",
+      "speakerId": "chair",
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "+0%",
+      "sourceHash": "8464a8af3c1e77f2b6ce79a9f7a7f15a788f2ee44243418845173776cf334742",
+      "announcement": "",
+      "criteria": [],
+      "start": 71.772,
+      "end": 79.668
+    },
+    {
+      "speaker": "David Carter",
+      "speakerId": "finance",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "-2%",
+      "sourceHash": "7ee97800e398bab5a527b5b9bfe462f2f8c867867b2a034414676f12c16bc26c",
+      "announcement": "",
+      "criteria": [
+        2,
+        3
+      ],
+      "start": 80.118,
+      "end": 116.862
+    },
+    {
+      "speaker": "Rachel Brooks",
+      "speakerId": "operations",
+      "voice": "en-US-EmmaMultilingualNeural",
+      "rate": "+1%",
+      "sourceHash": "636960aedd6d395dfea723afc4940a96abfda31c2a70d3fd4eedcddf353bcd5e",
+      "announcement": "Rachel Brooks, chief operating officer.",
+      "criteria": [
+        4
+      ],
+      "start": 117.312,
+      "end": 140.904
+    },
+    {
+      "speaker": "Jennifer Mitchell",
+      "speakerId": "chair",
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "+0%",
+      "sourceHash": "a034cff57b4f1a67a3ec7af54ab3d778ea38b9d1650215d66b104920bb040ab9",
+      "announcement": "",
+      "criteria": [],
+      "start": 141.354,
+      "end": 150.042
+    },
+    {
+      "speaker": "David Carter",
+      "speakerId": "finance",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "-2%",
+      "sourceHash": "4d136282c602871876b574d8ab64fd4c651e5af958a08a2beb43bb8a500b87c0",
+      "announcement": "",
+      "criteria": [
+        5
+      ],
+      "start": 150.492,
+      "end": 169.14
+    },
+    {
+      "speaker": "Michael Reynolds",
+      "speakerId": "legal",
+      "voice": "en-US-BrianMultilingualNeural",
+      "rate": "-2%",
+      "sourceHash": "7ed71aee164bd35e60538488c33c70ca6143cd9247de1f2e6fa789164f590235",
+      "announcement": "Michael Reynolds, general counsel.",
+      "criteria": [
+        6
+      ],
+      "start": 169.59,
+      "end": 196.902
+    },
+    {
+      "speaker": "David Carter",
+      "speakerId": "finance",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "-2%",
+      "sourceHash": "672782ce0fd20fe680e96a1e2cad555d9a18b687504d365b12532d189aefb204",
+      "announcement": "",
+      "criteria": [
+        7
+      ],
+      "start": 197.352,
+      "end": 217.44
+    },
+    {
+      "speaker": "Rachel Brooks",
+      "speakerId": "operations",
+      "voice": "en-US-EmmaMultilingualNeural",
+      "rate": "+1%",
+      "sourceHash": "3208e08e5e4ccae859b3f4d9b3443130e337c82757a158149172d4e6258cdc0d",
+      "announcement": "",
+      "criteria": [
+        8
+      ],
+      "start": 217.89,
+      "end": 241.386
+    },
+    {
+      "speaker": "Jennifer Mitchell",
+      "speakerId": "chair",
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "+0%",
+      "sourceHash": "33fb755839a735076dc2c1e26fd6d919b96d95f9f2ac318dcc6d8b85877d283a",
+      "announcement": "",
+      "criteria": [],
+      "start": 241.836,
+      "end": 250.068
+    },
+    {
+      "speaker": "Rachel Brooks",
+      "speakerId": "operations",
+      "voice": "en-US-EmmaMultilingualNeural",
+      "rate": "+1%",
+      "sourceHash": "d81501f0d12b01b75b4f8e6df17b3c2ac83012ec37ff02a6f5ef7c46143ad0c9",
+      "announcement": "",
+      "criteria": [
+        9
+      ],
+      "start": 250.518,
+      "end": 269.142
+    },
+    {
+      "speaker": "Michael Reynolds",
+      "speakerId": "legal",
+      "voice": "en-US-BrianMultilingualNeural",
+      "rate": "-2%",
+      "sourceHash": "989305983127567daf65b5624017db4bf032c09d501a3711ecd7187d99264184",
+      "announcement": "",
+      "criteria": [
+        10
+      ],
+      "start": 269.592,
+      "end": 288.576
+    },
+    {
+      "speaker": "Jennifer Mitchell",
+      "speakerId": "chair",
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "+0%",
+      "sourceHash": "1c2ec8b5f6f7aa80f1007e7dc74badf980d975641791793a7e79e8cf3abf2eeb",
+      "announcement": "",
+      "criteria": [],
+      "start": 289.026,
+      "end": 329.418
+    }
+  ],
+  "backgroundNoise": {
+    "type": "Synthetic band-limited pink room noise",
+    "seed": 20271021,
+    "intervalSeconds": 30,
+    "durationSeconds": 7,
+    "firstStartSeconds": 30,
+    "fadeSeconds": 0.1,
+    "rmsAmplitudeRatio": 0.5,
+    "relativeDb": -6.020599913279624,
+    "reference": "RMS of the unfiltered speech over each complete noise window, including pauses",
+    "commonMixGain": 0.9121819734289977,
+    "windows": [
+      {
+        "start": 30,
+        "end": 37.0,
+        "voiceRms": 2779.1182432123956,
+        "noiseRms": 1389.5591216061978,
+        "amplitudeRatio": 0.5
+      },
+      {
+        "start": 60,
+        "end": 67.0,
+        "voiceRms": 3640.411372649944,
+        "noiseRms": 1820.205686324972,
+        "amplitudeRatio": 0.5
+      },
+      {
+        "start": 90,
+        "end": 97.0,
+        "voiceRms": 3245.853248855706,
+        "noiseRms": 1622.926624427853,
+        "amplitudeRatio": 0.5
+      },
+      {
+        "start": 120,
+        "end": 127.0,
+        "voiceRms": 3302.763863989342,
+        "noiseRms": 1651.381931994671,
+        "amplitudeRatio": 0.5
+      },
+      {
+        "start": 150,
+        "end": 157.0,
+        "voiceRms": 3245.606021555106,
+        "noiseRms": 1622.803010777553,
+        "amplitudeRatio": 0.5
+      },
+      {
+        "start": 180,
+        "end": 187.0,
+        "voiceRms": 3289.073873221146,
+        "noiseRms": 1644.536936610573,
+        "amplitudeRatio": 0.5
+      },
+      {
+        "start": 210,
+        "end": 217.0,
+        "voiceRms": 3221.749744815733,
+        "noiseRms": 1610.8748724078664,
+        "amplitudeRatio": 0.5
+      },
+      {
+        "start": 240,
+        "end": 247.0,
+        "voiceRms": 2827.9881716660934,
+        "noiseRms": 1413.994085833047,
+        "amplitudeRatio": 0.5
+      },
+      {
+        "start": 270,
+        "end": 277.0,
+        "voiceRms": 3371.38517906322,
+        "noiseRms": 1685.69258953161,
+        "amplitudeRatio": 0.5
+      },
+      {
+        "start": 300,
+        "end": 307.0,
+        "voiceRms": 2840.5227223684847,
+        "noiseRms": 1420.2613611842423,
+        "amplitudeRatio": 0.5
+      }
+    ],
+    "processing": "Noise and speech mixed locally, then passed together through hearing-loss processing. No wall-clock timers."
+  }
+}

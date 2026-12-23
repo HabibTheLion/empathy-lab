@@ -1,0 +1,164 @@
+/* HomePage 7:696: original 1394 × 970 frame, 671 × 412 cards, 52 / 48 gaps. */
+@font-face {
+  font-family: 'Empathy Inter';
+  src: url('../assets/fonts/Inter-Variable.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+body.home-mode {
+  background: #fff;
+}
+
+.home-shell {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  font-family: 'Empathy Inter', Inter, Arial, sans-serif;
+  font-optical-sizing: none;
+}
+
+.home-screen {
+  width: 100%;
+  max-width: 1394px;
+  container-type: inline-size;
+}
+
+.home-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.home-extension-row {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5782cqw; /* 22px at the source width */
+}
+
+.home-extension {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  width: 30.8465cqw;
+  min-width: max-content;
+  height: 5.4519cqw;
+  padding: 8px clamp(8px, 1.1cqw, 16px);
+  border-radius: 6px;
+  background: #8400ec;
+  color: #fff;
+  font-size: clamp(16px, 2.2956cqw, 32px);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.home-extension:hover {
+  background: #7900d6;
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 3.7303cqw;
+  row-gap: 3.4433cqw;
+}
+
+.home-card {
+  position: relative;
+  display: block;
+  aspect-ratio: 671 / 412;
+  container-type: inline-size;
+  border-radius: 17px;
+  background: #0053af;
+  color: #fff;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.home-card-art {
+  position: absolute;
+  width: 33.9791%;
+  height: auto;
+  left: 32.9359%;
+  top: 8.4951%;
+}
+
+.home-card-copy {
+  position: absolute;
+  top: 64.0777%;
+  left: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.home-card-eyebrow {
+  font-size: max(1rem, 3.8748cqw);
+  font-weight: 400;
+  line-height: 1.21;
+}
+
+.home-card-label {
+  font-size: clamp(1.75rem, 9.538cqw, 4rem);
+  font-weight: 700;
+  line-height: 1.21;
+}
+
+.home-card:hover {
+  background: #004a9c;
+}
+.home-card:focus-visible {
+  outline-offset: 5px;
+}
+
+@media (min-width: 900px) and (min-height: 700px) {
+  /* Like Figma's scale-down view, fit the complete desktop composition. */
+  .home-screen {
+    width: min(100%, calc((100svh - 48px) * 1.4371134));
+  }
+}
+
+@media (max-width: 650px) {
+  .home-shell {
+    padding: 24px 16px;
+  }
+  .home-extension-row {
+    margin-bottom: 24px;
+  }
+  .home-extension {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+  }
+  .home-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .home-card {
+    border-radius: 12px;
+  }
+}
+
+/* Keep the decorative pictograms visible in Windows high contrast mode. */
+@media (forced-colors: active) {
+  .home-card,
+  .home-extension {
+    outline: 2px solid LinkText;
+  }
+  .home-card-art {
+    forced-color-adjust: none;
+  }
+}

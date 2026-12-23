@@ -1,0 +1,59 @@
+{
+  "duration": 45,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "language": "en-US",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voiceLabel": "en-US-AndrewMultilingualNeural",
+  "cloudServices": true,
+  "watermark": false,
+  "burnedCaptions": true,
+  "captionTrack": "captions.en.vtt",
+  "audioScenes": [
+    {
+      "scene": 0,
+      "speechSeconds": 6.321666666666666,
+      "speed": 1.1633136482939632
+    },
+    {
+      "scene": 1,
+      "speechSeconds": 6.323833333333333,
+      "speed": 0.8629068241469817
+    },
+    {
+      "scene": 2,
+      "speechSeconds": 6.329583333333333,
+      "speed": 1.0258464566929135
+    },
+    {
+      "scene": 3,
+      "speechSeconds": 10.33225,
+      "speed": 1.1445209339774558
+    },
+    {
+      "scene": 4,
+      "speechSeconds": 5.335041666666666,
+      "speed": 1.3830841121495328
+    },
+    {
+      "scene": 5,
+      "speechSeconds": 6.333875,
+      "speed": 1.3733005249343833
+    }
+  ],
+  "sources": [
+    {
+      "label": "NEI - Types of color vision deficiency",
+      "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness/types-color-vision-deficiency"
+    },
+    {
+      "label": "MedlinePlus Genetics - Inherited color vision deficiency",
+      "url": "https://medlineplus.gov/genetics/condition/color-vision-deficiency/"
+    },
+    {
+      "label": "W3C - Understanding use of color",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+    }
+  ]
+}

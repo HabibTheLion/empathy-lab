@@ -1,0 +1,215 @@
+.ad-workspace {
+  max-width: 1480px;
+}
+.ad-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.ad-heading a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.ad-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(320px, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+.ad-options {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #dce3ec;
+  border-radius: 12px;
+  position: sticky;
+  top: 20px;
+}
+.ad-options h2 {
+  color: #6900ba;
+  font-size: 23px;
+}
+.ad-options p {
+  line-height: 1.65;
+  font-size: 14px;
+}
+.ad-options fieldset {
+  border: 0;
+  padding: 0;
+  margin: 20px 0;
+  display: grid;
+  gap: 8px;
+}
+.ad-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+  padding: 10px 8px;
+  border-radius: 6px;
+  line-height: 1.4;
+}
+.ad-option:has(input:checked) {
+  background: #f4edfb;
+}
+.ad-option input {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+  margin: 2px 0;
+  accent-color: #8400ec;
+}
+.ad-option strong {
+  font-size: 15px;
+  display: block;
+}
+.ad-option small {
+  display: block;
+  color: #526375;
+  font-size: 13px;
+  margin-top: 4px;
+}
+.ad-control-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+.ad-control-actions button {
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 1px solid #0053af;
+  border-radius: 7px;
+  background: #fff;
+  color: #0053af;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1.4;
+}
+.ad-control-actions button:hover {
+  background: #eaf2fc;
+}
+.ad-control-actions button:disabled {
+  border-color: #c5ced7;
+  color: #657585;
+  background: #f4f6f9;
+  cursor: default;
+}
+.ad-control-actions [data-ad-reset] {
+  background: #0053af;
+  color: #fff;
+}
+#ad-speed-controls {
+  padding: 16px 0;
+  border-top: 1px solid #dce3ec;
+}
+#ad-speed-controls label {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+#ad-speed {
+  width: 100%;
+  min-height: 44px;
+  accent-color: #8400ec;
+}
+.ad-help {
+  color: #526375;
+}
+.ad-options [hidden] {
+  display: none;
+}
+#ad-status {
+  background: #f4f6fa;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 0;
+}
+.ad-workspace .dy-message h2 {
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.35;
+  margin: 0 0 24px;
+  color: #06284c;
+}
+.ad-preview {
+  overflow-wrap: anywhere;
+  line-height: 1.95;
+  min-height: 200px;
+}
+.ad-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+.ad-letter {
+  display: inline-block;
+  margin-right: var(--ad-gap);
+  transform: translateY(calc(var(--ad-y) + var(--ad-wave))) scale(var(--ad-scale));
+  transform-origin: center center;
+}
+.ad-waves .ad-letter {
+  animation: ad-wave 3.8s ease-in-out infinite;
+  animation-delay: var(--ad-phase);
+}
+.ad-paused .ad-letter {
+  animation-play-state: paused;
+}
+.ad-reveal .ad-letter,
+.ad-reveal .ad-separator {
+  filter: blur(2.5px);
+}
+.ad-reveal .ad-clear {
+  filter: none;
+}
+@keyframes ad-wave {
+  0%,
+  100% {
+    transform: translateY(calc(var(--ad-y) - 0.16em)) scale(var(--ad-scale));
+  }
+  50% {
+    transform: translateY(calc(var(--ad-y) + 0.16em)) scale(var(--ad-scale));
+  }
+}
+.home-card--alldyssim {
+  grid-column: 1/-1;
+  width: calc((100% - 3.7303cqw) / 2);
+  justify-self: center;
+}
+@media (max-width: 1050px) {
+  .ad-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ad-options {
+    position: static;
+  }
+  .ad-options fieldset {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 650px) {
+  .home-card--alldyssim {
+    grid-column: auto;
+    width: 100%;
+  }
+  .ad-options {
+    padding: 20px 16px;
+  }
+  .ad-options fieldset {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ad-control-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ad-preview {
+    font-size: 16px;
+  }
+}
+@media (forced-colors: active) {
+  .ad-control-actions button {
+    border: 2px solid ButtonText;
+  }
+}

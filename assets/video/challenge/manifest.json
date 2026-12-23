@@ -1,0 +1,59 @@
+{
+  "duration": 45,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "language": "en-US",
+  "voice": "en-US-BrianMultilingualNeural",
+  "voiceLabel": "en-US-BrianMultilingualNeural",
+  "cloudServices": true,
+  "watermark": false,
+  "burnedCaptions": true,
+  "captionTrack": "captions.en.vtt",
+  "audioScenes": [
+    {
+      "scene": 0,
+      "speechSeconds": 6.326125,
+      "speed": 0.9282086614173228
+    },
+    {
+      "scene": 1,
+      "speechSeconds": 6.328041666666667,
+      "speed": 0.9823425196850394
+    },
+    {
+      "scene": 2,
+      "speechSeconds": 6.32875,
+      "speed": 1.0019094488188978
+    },
+    {
+      "scene": 3,
+      "speechSeconds": 10.324541666666667,
+      "speed": 0.9106441223832528
+    },
+    {
+      "scene": 4,
+      "speechSeconds": 5.315041666666667,
+      "speed": 1.0687616822429908
+    },
+    {
+      "scene": 5,
+      "speechSeconds": 6.332791666666667,
+      "speed": 1.2953018372703413
+    }
+  ],
+  "sources": [
+    {
+      "label": "NEI - Glaucoma and peripheral vision",
+      "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma"
+    },
+    {
+      "label": "CDC - Modeled US glaucoma estimates",
+      "url": "https://www.cdc.gov/vision-health-data/prevalence-estimates/prevalence-estimates-glaucoma.html"
+    },
+    {
+      "label": "W3C WAI - Visual abilities and barriers",
+      "url": "https://www.w3.org/WAI/people-use-web/abilities-barriers/#visual"
+    }
+  ]
+}

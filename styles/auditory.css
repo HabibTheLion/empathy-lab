@@ -1,0 +1,142 @@
+/* Frame 7:843 shares the large introduction card with the Visual experience. */
+.auditory-content {
+  position: absolute;
+  left: 5.2513%;
+  top: 19.3227%;
+  width: 70.1425%;
+  display: grid;
+  gap: 1.7254cqw;
+  font-size: clamp(1rem, 1.8005cqw, 1.5rem);
+  line-height: 1.666667;
+}
+.auditory-section h2 {
+  margin: 0 0 1.8005cqw;
+  font-size: clamp(1.5rem, 3.0008cqw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+.auditory-section p,
+.auditory-section ul {
+  margin: 0;
+  padding: 0;
+}
+.auditory-list,
+.auditory-appearance {
+  list-style: none;
+}
+.auditory-bullet {
+  display: block;
+  padding-left: 2.7007cqw;
+  position: relative;
+}
+.auditory-bullet::before {
+  content: '•';
+  position: absolute;
+  left: 0.84396cqw;
+}
+.auditory-continuation {
+  display: block;
+}
+.auditory-content a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.auditory-content a:hover {
+  text-decoration-thickness: 2px;
+}
+.auditory-instruction {
+  position: absolute;
+  right: 5.8515%;
+  top: 93.6255%;
+  margin: 0;
+  font-size: clamp(1rem, 2.4006cqw, 2rem);
+  font-style: italic;
+  line-height: 1.25;
+}
+.auditory-start {
+  box-shadow: 0 4px 4px #00000040;
+}
+@media (max-width: 1100px), (max-height: 800px) {
+  .auditory-intro-mode .visual-shell {
+    padding: 24px 16px;
+  }
+  .auditory-screen {
+    width: 100%;
+    aspect-ratio: auto;
+    padding: 80px 24px 24px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(64px, 14vw, 140px);
+    gap: 28px 12px;
+  }
+  .auditory-screen .visual-back {
+    left: 20px;
+    top: 16px;
+    width: 44px;
+  }
+  .auditory-screen .visual-heading {
+    position: static;
+    padding-top: 0;
+    grid-column: 1;
+    grid-row: 1;
+    align-self: center;
+  }
+  .auditory-screen .visual-heading > span {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .auditory-screen .visual-heading h1 {
+    font-size: clamp(1.25rem, 4.4vw, 3rem);
+    line-height: 1.2;
+  }
+  .auditory-screen .visual-eye {
+    position: static;
+    width: 100%;
+    margin: 0;
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+  }
+  .auditory-screen .visual-start {
+    grid-column: 1 / -1;
+    position: static;
+    justify-self: end;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    padding: 18px 20px;
+    font-size: 1rem;
+    border-radius: 12px;
+  }
+  .auditory-content {
+    grid-column: 1 / -1;
+    position: static;
+    width: 100%;
+    font-size: 1rem;
+    line-height: 1.65;
+    gap: 28px;
+  }
+  .auditory-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+  }
+  .auditory-list li + li {
+    margin-top: 8px;
+  }
+  .auditory-bullet {
+    padding-left: 22px;
+  }
+  .auditory-bullet::before {
+    left: 6px;
+  }
+  .auditory-appearance {
+    margin-top: 8px !important;
+  }
+  .auditory-instruction {
+    grid-column: 1 / -1;
+    position: static;
+    font-size: 1rem;
+    text-align: right;
+    margin-top: -12px;
+  }
+}

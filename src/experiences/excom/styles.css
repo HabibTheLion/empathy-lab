@@ -1,0 +1,547 @@
+.excom-mode {
+  background: #f3f5fa;
+  color: #112e4c;
+}
+.ex-header {
+  background: #fff;
+  border-bottom: 1px solid #dce3ed;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px max(24px, calc((100% - 1280px) / 2));
+  flex-wrap: wrap;
+}
+.ex-header a {
+  font-weight: 650;
+  color: #0053af;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.ex-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+  line-height: 1.65;
+}
+.ex-wrap h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  margin: 12px 0 16px;
+  color: #102c49;
+}
+.ex-wrap h2 {
+  font-size: 24px;
+  line-height: 1.3;
+  margin: 0 0 16px;
+}
+.ex-wrap h3 {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.ex-wrap p {
+  margin: 0 0 18px;
+}
+.ex-wrap a {
+  color: #0053af;
+  text-underline-offset: 3px;
+}
+.ex-kicker {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  font-weight: 750;
+  color: #234a70;
+}
+.ex-lead {
+  font-size: 20px;
+  color: #425974;
+}
+.ex-panel {
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #d9e1ed;
+  border-radius: 16px;
+  min-width: 0;
+}
+.ex-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+.ex-tag,
+.ex-recording {
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  border-radius: 6px;
+  background: #e6effa;
+  color: #144d85;
+  padding: 8px 12px;
+}
+.ex-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(320px, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.ex-meeting {
+  background: linear-gradient(145deg, #fff 25%, #f7faff);
+}
+.ex-meeting-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+  font-size: 14px;
+  color: #425974;
+}
+.ex-attendees {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 12px;
+  list-style: none;
+  margin: 26px 0;
+  padding: 0;
+}
+.ex-attendees li {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 0 10px;
+  align-items: center;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.ex-attendees li > span:last-child {
+  grid-column: 2;
+  color: #425974;
+  font-size: 12px;
+}
+.ex-avatar {
+  grid-row: span 2;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #dceafd;
+  color: #0053af;
+  font-weight: 750;
+}
+.ex-player {
+  border-top: 1px solid #dce3ed;
+  padding-top: 24px;
+}
+.ex-wrap button,
+.ex-wrap .ex-primary {
+  border: 1px solid #7895b3;
+  border-radius: 7px;
+  background: #fff;
+  color: #0053af;
+  min-height: 46px;
+  padding: 10px 16px;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+}
+.ex-wrap .ex-primary {
+  background: #0053af;
+  color: #fff;
+  border-color: #0053af;
+}
+.ex-wrap button:hover {
+  background: #eef4fc;
+}
+.ex-wrap button:disabled {
+  background: #e6ebf1;
+  color: #435870;
+  border-color: #abb9c8;
+  cursor: wait;
+}
+.ex-wrap .ex-primary:hover {
+  background: #00458e;
+}
+.ex-wrap a:focus-visible,
+.ex-wrap button:focus-visible,
+.ex-wrap input:focus-visible,
+.ex-wrap summary:focus-visible {
+  outline: 3px solid #0053af;
+  outline-offset: 4px;
+}
+.ex-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 12px 0 24px;
+}
+.ex-actions > a:not(.ex-primary) {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.ex-wrap input[type='range'] {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  accent-color: #0053af;
+  margin: 4px 0 10px;
+  cursor: pointer;
+}
+.ex-wrap input[type='radio'] {
+  width: 22px;
+  height: 22px;
+  accent-color: #0053af;
+  flex-shrink: 0;
+}
+.ex-wrap label {
+  font-weight: 650;
+}
+.ex-time {
+  display: flex;
+  justify-content: space-between;
+  font-variant-numeric: tabular-nums;
+  font-size: 14px;
+  color: #425974;
+}
+.ex-wrap .ex-muted {
+  font-size: 14px;
+  color: #425974;
+  line-height: 1.6;
+}
+.ex-presets {
+  border: 0;
+  padding: 0;
+  margin: 22px 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.ex-presets legend {
+  font-weight: 750;
+  margin-bottom: 12px;
+}
+.ex-presets label,
+.ex-answers label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  border: 1px solid #adc1d7;
+  border-radius: 7px;
+  padding: 10px;
+  cursor: pointer;
+}
+.ex-presets label:has(:checked),
+.ex-answers label:has(:checked) {
+  background: #e5effd;
+  border-color: #0053af;
+  box-shadow: inset 0 0 0 1px #0053af;
+}
+.ex-current {
+  border-left: 4px solid #0053af;
+  padding: 8px 12px;
+  background: #edf4fc;
+  font-weight: 700;
+}
+.ex-settings button {
+  width: 100%;
+  margin: 0 0 16px;
+}
+.ex-transcript {
+  margin-top: 24px;
+}
+.ex-wrap summary {
+  font-size: 18px;
+  font-weight: 750;
+  cursor: pointer;
+  min-height: 44px;
+  padding: 6px 0;
+}
+.ex-transcript section {
+  border-top: 1px solid #dce3ed;
+  padding-top: 18px;
+  margin-top: 20px;
+}
+.ex-next {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 28px;
+}
+.ex-next h2 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+.ex-next p {
+  margin: 0;
+}
+.ex-next .ex-primary {
+  flex-shrink: 0;
+}
+.ex-intro {
+  max-width: 880px;
+  margin: auto;
+  padding: 44px;
+}
+.ex-intro > img {
+  float: right;
+  margin: 0 0 16px 24px;
+  max-width: 28%;
+  height: auto;
+}
+.ex-intro section {
+  margin-top: 28px;
+}
+.ex-note {
+  border-left: 4px solid #0053af;
+  padding: 18px 24px;
+  background: #e9f1fb;
+  margin: 24px 0 36px;
+}
+.ex-note p {
+  margin: 0 0 12px;
+}
+.ex-question-wrap {
+  max-width: 960px;
+}
+.ex-question {
+  margin-bottom: 24px;
+  padding: 12px 24px 24px;
+}
+.ex-question legend {
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.6;
+  max-width: 100%;
+  padding: 8px 12px;
+}
+.ex-q-number {
+  color: #0053af;
+  font-weight: 800;
+}
+.ex-required {
+  font-size: 13px;
+  color: #425974;
+  font-weight: 400;
+}
+.ex-answers {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+.ex-answers label {
+  min-width: 128px;
+  justify-content: center;
+}
+.ex-result-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 32px 0;
+}
+.ex-score {
+  display: block;
+  font-size: 54px;
+  font-weight: 800;
+  color: #0053af;
+  margin-bottom: 16px;
+}
+.ex-score small {
+  font-size: 18px;
+  color: #425974;
+}
+.ex-correction {
+  margin: 24px 0;
+}
+.ex-correction li {
+  padding: 10px 0;
+  border-bottom: 1px solid #dce3ed;
+}
+.ex-correction ol {
+  padding-left: 24px;
+}
+#ex-player-error {
+  background: #fff0ee;
+  color: #8b2018;
+  padding: 12px;
+  border-left: 4px solid #8b2018;
+}
+@media (max-width: 1000px) {
+  .ex-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 650px) {
+  .ex-header {
+    padding: 12px 16px;
+    gap: 0;
+  }
+  .ex-wrap {
+    padding: 28px 16px 40px;
+  }
+  .ex-panel {
+    padding: 22px 18px;
+  }
+  .ex-next {
+    display: block;
+  }
+  .ex-next a {
+    margin-top: 20px;
+    width: 100%;
+  }
+  .ex-attendees {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ex-result-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ex-actions {
+    align-items: stretch;
+  }
+  .ex-actions .ex-primary {
+    width: 100%;
+  }
+  .ex-question {
+    padding: 8px 14px 20px;
+  }
+  .ex-question legend {
+    font-size: 17px;
+    padding: 6px;
+  }
+  .ex-answers label {
+    min-width: 0;
+    flex: 1;
+  }
+  .ex-intro {
+    padding: 24px 20px;
+  }
+}
+@media (forced-colors: active) {
+  .ex-panel,
+  .ex-note {
+    border: 1px solid CanvasText;
+  }
+  .ex-avatar {
+    outline: 1px solid CanvasText;
+  }
+}
+/* Hearing information card uses the platform's original blue identity. */
+.ex-wrap .ex-hearing-card {
+  background: #0053af;
+  color: #fff;
+  border-color: #0053af;
+}
+.ex-wrap .ex-hearing-card h1,
+.ex-wrap .ex-hearing-card h2,
+.ex-wrap .ex-hearing-card .ex-kicker,
+.ex-wrap .ex-hearing-card .ex-lead,
+.ex-wrap .ex-hearing-card a {
+  color: #fff;
+}
+.ex-wrap .ex-hearing-card .ex-primary {
+  background: #fff;
+  color: #0053af;
+  border-color: #fff;
+}
+.ex-wrap .ex-hearing-card .ex-primary:hover {
+  background: #e6effa;
+}
+.ex-wrap .ex-hearing-card a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 5px;
+}
+
+.ex-intro-actions > .ex-primary {
+  margin-left: auto;
+}
+
+.ex-scrolling-demo {
+  margin-top: 28px;
+}
+.ex-scrolling-demo summary {
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 44px;
+  padding: 8px 0;
+}
+.ex-scrolling-demo[open] summary {
+  margin-bottom: 16px;
+}
+.ex-text-options {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.ex-text-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.ex-text-options input {
+  width: 20px;
+  height: 20px;
+  accent-color: #0053af;
+}
+.ex-text-window {
+  height: 250px;
+  overflow-y: auto;
+  position: relative;
+  border: 1px solid #7895b3;
+  border-radius: 8px;
+  background: #f3f5fa;
+  overscroll-behavior: contain;
+}
+.ex-text-window:focus-visible {
+  outline: 3px solid #0053af;
+  outline-offset: 4px;
+}
+.ex-text-lines {
+  list-style: none;
+  padding: 14px;
+  margin: 0;
+}
+.ex-text-lines li {
+  padding: 14px 18px;
+  margin: 6px 0;
+  color: #425974;
+  font-size: 22px;
+  line-height: 1.7;
+  border-left: 4px solid transparent;
+}
+.ex-text-lines li[aria-current='true'] {
+  background: #e0ecfc;
+  color: #102c49;
+  border-left-color: #0053af;
+}
+.ex-text-speaker {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  color: #234a70;
+}
+.ex-soft-letter {
+  display: inline-block;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ex-text-window {
+    scroll-behavior: auto;
+  }
+}

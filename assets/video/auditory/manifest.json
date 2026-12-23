@@ -1,0 +1,59 @@
+{
+  "duration": 45,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "language": "en-US",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "voiceLabel": "en-US-EmmaMultilingualNeural",
+  "cloudServices": true,
+  "watermark": false,
+  "burnedCaptions": true,
+  "captionTrack": "captions.en.vtt",
+  "audioScenes": [
+    {
+      "scene": 0,
+      "speechSeconds": 6.323625,
+      "speed": 0.8574671916010499
+    },
+    {
+      "scene": 1,
+      "speechSeconds": 6.324583333333333,
+      "speed": 0.8848031496062992
+    },
+    {
+      "scene": 2,
+      "speechSeconds": 6.332125,
+      "speed": 1.248674540682415
+    },
+    {
+      "scene": 3,
+      "speechSeconds": 10.321125,
+      "speed": 0.8362640901771337
+    },
+    {
+      "scene": 4,
+      "speechSeconds": 5.331666666666667,
+      "speed": 1.078753894080997
+    },
+    {
+      "scene": 5,
+      "speechSeconds": 6.334708333333333,
+      "speed": 1.4338910761154857
+    }
+  ],
+  "sources": [
+    {
+      "label": "WHO - Deafness and hearing loss",
+      "url": "https://www.who.int/en/news-room/fact-sheets/detail/deafness-and-hearing-loss"
+    },
+    {
+      "label": "NIDCD - Hearing statistics",
+      "url": "https://www.nidcd.nih.gov/health/statistics/quick-statistics-hearing"
+    },
+    {
+      "label": "W3C WAI - Accessible audio and video",
+      "url": "https://www.w3.org/WAI/media/av/"
+    }
+  ]
+}

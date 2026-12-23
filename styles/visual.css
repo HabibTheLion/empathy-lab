@@ -1,0 +1,202 @@
+/* Visual explanation, frame 7:716 — large card, 1333 × 1004, with real HTML text. */
+body.visual-intro-mode {
+  background: #fff;
+}
+
+.visual-shell {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 56px;
+  font-family: 'Empathy Inter', Inter, Arial, sans-serif;
+  font-optical-sizing: none;
+}
+
+.visual-screen {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  max-width: 1333px;
+  aspect-ratio: 1333 / 1004;
+  border-radius: 17px;
+  background: #0053af;
+  color: #fff;
+}
+
+.visual-back {
+  position: absolute;
+  left: 2.6257%;
+  top: 7.0717%;
+  width: 4.2011cqw;
+  min-width: 44px;
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 4px;
+}
+
+.visual-back img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.visual-back:hover {
+  background: #004a9c;
+}
+
+.visual-heading {
+  position: absolute;
+  top: 3.9841%;
+  left: 14%;
+  right: 14%;
+  text-align: center;
+}
+
+.visual-heading > span {
+  display: block;
+  font-size: clamp(1rem, 1.9505cqw, 1.625rem);
+  font-weight: 400;
+  line-height: 1.1923;
+}
+
+.visual-heading h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4.8012cqw, 4rem);
+  font-weight: 700;
+  line-height: 1.2031;
+}
+
+.visual-eye {
+  position: absolute;
+  left: 78.3196%;
+  top: 3.3865%;
+  width: 17.1043%;
+  height: auto;
+}
+
+.visual-content {
+  position: absolute;
+  left: 5.2513%;
+  top: 19.3227%;
+  width: 86.8717%;
+  display: grid;
+  gap: 3.0758cqw;
+}
+
+.visual-section h2 {
+  margin: 0 0 1.8005cqw;
+  font-size: clamp(1.5rem, 3.0008cqw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.visual-section p {
+  margin: 0;
+  font-size: clamp(1rem, 2.4006cqw, 2rem);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.005em;
+  white-space: pre-line;
+}
+
+.visual-start {
+  position: absolute;
+  right: 5.8515%;
+  top: 83.4661%;
+  width: 24.6812%;
+  min-width: max-content;
+  height: 9.3625%;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 1.5004cqw;
+  border-radius: 17px;
+  background: #fff;
+  color: #0053af;
+  font-size: clamp(1rem, 2.4006cqw, 2rem);
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.visual-start:hover {
+  background: #e7f4ff;
+}
+
+@media (min-width: 901px) and (min-height: 700px) {
+  .visual-screen {
+    width: min(100%, calc((100svh - 112px) * 1.3276892));
+  }
+}
+
+@media (max-width: 900px) {
+  .visual-shell {
+    padding: 24px 16px;
+  }
+  .visual-screen {
+    aspect-ratio: auto;
+    padding: 24px;
+    display: grid;
+    gap: 28px;
+  }
+  .visual-back {
+    left: 20px;
+    top: 16px;
+    width: 44px;
+  }
+  .visual-heading {
+    position: static;
+    padding-top: 48px;
+  }
+  .visual-heading > span {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .visual-heading h1 {
+    font-size: clamp(1.75rem, 6vw, 3rem);
+    line-height: 1.2;
+  }
+  .visual-eye {
+    position: static;
+    width: 112px;
+    margin: -12px auto 0;
+  }
+  .visual-content {
+    position: static;
+    width: 100%;
+    gap: 28px;
+  }
+  .visual-section h2 {
+    margin-bottom: 12px;
+    font-size: 1.5rem;
+  }
+  .visual-section p {
+    font-size: 1rem;
+    line-height: 1.5;
+    white-space: normal;
+  }
+  .visual-start {
+    position: static;
+    justify-self: end;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    padding: 18px 20px;
+    font-size: 1rem;
+    border-radius: 12px;
+  }
+}
+
+@media (forced-colors: active) {
+  .visual-screen,
+  .visual-back,
+  .visual-start {
+    outline: 2px solid LinkText;
+  }
+  .visual-eye,
+  .visual-back img {
+    forced-color-adjust: none;
+  }
+}

@@ -1,0 +1,97 @@
+/* Parkinson 7:704 — original bulleted content and dopamine note. */
+.motricity-screen .visual-content {
+  width: 70.1425%;
+}
+.motricity-screen .intro-bullet-list {
+  margin: 0;
+  padding: 0 0 0 3.6009cqw;
+  font-size: clamp(1rem, 2.4006cqw, 2rem);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.005em;
+  list-style: disc;
+}
+.motricity-fact {
+  position: absolute;
+  left: 81.5454%;
+  top: 60.6574%;
+  width: 12.3781%;
+  font-size: clamp(0.875rem, 1.5004cqw, 1.25rem);
+  line-height: 1.3;
+  text-align: right;
+}
+@media (max-width: 1100px), (max-height: 800px) {
+  .motricity-intro-mode .visual-shell {
+    padding: 24px 16px;
+  }
+  .motricity-screen {
+    width: 100%;
+    aspect-ratio: auto;
+    padding: 80px 24px 24px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(64px, 14vw, 140px);
+    gap: 28px 12px;
+  }
+  .motricity-screen .visual-back {
+    left: 20px;
+    top: 16px;
+    width: 44px;
+  }
+  .motricity-screen .visual-heading {
+    position: static;
+    padding-top: 0;
+    grid-column: 1;
+    grid-row: 1;
+    align-self: center;
+  }
+  .motricity-screen .visual-heading > span {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .motricity-screen .visual-heading h1 {
+    font-size: clamp(1.25rem, 4.4vw, 3rem);
+    line-height: 1.2;
+  }
+  .motricity-screen .visual-eye {
+    position: static;
+    width: 100%;
+    margin: 0;
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+  }
+  .motricity-screen .visual-content {
+    grid-column: 1 / -1;
+    position: static;
+    width: 100%;
+    gap: 28px;
+  }
+  .motricity-screen .visual-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+  }
+  .motricity-screen .intro-bullet-list {
+    padding-left: 24px;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .motricity-fact {
+    grid-column: 1 / -1;
+    position: static;
+    width: auto;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    text-align: left;
+  }
+  .motricity-screen .visual-start {
+    grid-column: 1 / -1;
+    position: static;
+    justify-self: end;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    padding: 18px 20px;
+    font-size: 1rem;
+    border-radius: 12px;
+  }
+}

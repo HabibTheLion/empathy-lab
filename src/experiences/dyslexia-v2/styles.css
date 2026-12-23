@@ -1,0 +1,48 @@
+.dv2-workspace .dy-layout {
+  grid-template-columns: minmax(0, 1.7fr) minmax(340px, 1fr);
+}
+.dv2-tools-stack {
+  display: grid;
+  gap: 24px;
+  min-width: 0;
+}
+#dv2-booking {
+  background: #fff;
+  border: 1px solid #dce3ec;
+  border-radius: 12px;
+  padding: 28px;
+}
+.dv2-tools-stack .ad-options {
+  position: static;
+}
+.dv2-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  line-height: 1.6;
+}
+.dv2-toolbar a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.dv2-workspace .dy-message h1 {
+  font-size: clamp(23px, 3vw, 30px);
+}
+.home-card--alldyssim {
+  grid-column: auto;
+  width: auto;
+  justify-self: stretch;
+}
+@media (max-width: 1050px) {
+  .dv2-workspace .dy-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 650px) {
+  #dv2-booking {
+    padding: 20px 16px;
+  }
+}

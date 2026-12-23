@@ -1,0 +1,4 @@
+{
+  "files": ["index.html", "favicon.svg"],
+  "directories": ["src", "styles", "assets", "downloads"]
+}

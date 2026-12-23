@@ -1,0 +1,75 @@
+/* Figma 43:965 — the same content for every pedagogical travel error. */
+body.travel-error-mode {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font-family: 'Review Poppins', Arial, sans-serif;
+}
+.te-error {
+  min-height: 962px;
+  min-height: max(962px, 100svh);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 147px 24px 80px;
+  box-sizing: border-box;
+}
+.te-mario {
+  display: block;
+  width: 394px;
+  height: 244px;
+  max-width: 100%;
+  object-fit: contain;
+}
+.te-error h1 {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.39;
+  margin: 16px 0;
+  width: 876px;
+  max-width: 100%;
+  color: #000;
+}
+.te-return {
+  display: grid;
+  place-items: center;
+  width: 228px;
+  max-width: 100%;
+  min-height: 46px;
+  background: #128085;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+}
+.te-return:hover {
+  background: #116d70;
+}
+.te-return:focus-visible {
+  outline: 3px solid #001447;
+  outline-offset: 5px;
+}
+@media (max-width: 800px) {
+  .te-error {
+    min-height: 100svh;
+    padding: clamp(36px, 12vh, 100px) 20px 48px;
+  }
+  .te-mario {
+    width: min(394px, 85vw);
+    height: auto;
+    aspect-ratio: 394/244;
+  }
+  .te-error h1 {
+    font-size: clamp(30px, 6vw, 48px);
+    line-height: 1.4;
+    margin: 20px 0 26px;
+  }
+}
+@media (forced-colors: active) {
+  .te-return {
+    border: 2px solid ButtonText;
+  }
+}

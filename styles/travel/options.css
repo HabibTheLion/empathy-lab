@@ -1,0 +1,564 @@
+/* Calendar frame 43:767, extending 43:706 and sharing the stay layout with 43:617. */
+.to-sidebar {
+  margin-top: 2px;
+}
+.to-sidebar .tc-transport {
+  min-height: 54px;
+  padding: 12px 14px;
+  gap: 4px;
+}
+.to-sidebar .tc-transport strong {
+  font-size: 14px;
+}
+.to-departure {
+  min-height: 55px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #eff0f4;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+.to-departure > span {
+  font-size: 22px;
+  color: #959a9e;
+  line-height: 1;
+}
+.to-departure > a {
+  margin-left: auto;
+  font-size: 11px;
+}
+.to-departure > a:hover {
+  text-decoration: underline;
+}
+.to-durations {
+  padding: 20px 12px 28px;
+}
+.to-durations h2 {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+.to-durations h2 > span {
+  font-size: 18px;
+  margin-right: 4px;
+}
+.to-night-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding: 0 3px;
+}
+.to-night {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+  min-height: 56px;
+  background: #fff;
+  color: #29363d;
+  border: 1px solid #d7d7d7;
+  border-radius: 4px;
+  box-shadow: 0 2px 3px #0002;
+  padding: 6px 5px;
+  text-align: left;
+  font-size: 10px;
+  line-height: 1.2;
+}
+.to-night > strong {
+  font-size: 11px;
+  line-height: 1.3;
+  letter-spacing: 0.6px;
+}
+.to-night > span[lang] {
+  color: #737373;
+  font-size: 9px;
+  margin: 1px 0;
+}
+.to-night-price {
+  font-size: 11px;
+  white-space: nowrap;
+  color: #d80000;
+  font-weight: 700;
+}
+.to-night-price small {
+  font-size: 8px;
+  margin-left: 2px;
+}
+.to-night:hover {
+  border-color: #2c6ed2;
+  background: #f5f9ff;
+}
+.to-night.is-selected {
+  border: 2px solid #0053af;
+  padding: 5px 4px;
+  background: #e8f2ff;
+  box-shadow: 0 0 0 1px #0053af;
+}
+.to-participants h2 {
+  margin: 0;
+  font-size: 14px;
+}
+.to-participants-toggle {
+  min-height: 55px;
+}
+.to-participants-toggle:not(:disabled) {
+  color: #29363d;
+  cursor: pointer;
+}
+.to-participants-toggle:not(:disabled):hover {
+  background: #f5f9ff;
+}
+.to-travellers {
+  padding: 12px 16px 20px;
+  border-top: 1px solid #eff0f4;
+}
+.to-travellers[hidden] {
+  display: none;
+}
+.to-counter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  padding: 10px 0;
+}
+.to-counter > div {
+  flex: 1;
+  min-width: 0;
+}
+.to-counter small {
+  display: block;
+  font-size: 10px;
+  color: #62676b;
+  line-height: 1.5;
+}
+.to-counter button {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #c8d3df;
+  border-radius: 4px;
+  background: #fff;
+  color: #29363d;
+  font-size: 20px;
+}
+.to-counter button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.to-counter output {
+  min-width: 18px;
+  text-align: center;
+  font-weight: 600;
+}
+.to-extra {
+  margin-top: 12px;
+  font-size: 12px;
+}
+.to-extra summary {
+  cursor: pointer;
+  padding: 8px 0;
+}
+.to-extra > button {
+  margin-top: 8px;
+  min-height: 36px;
+  background: #fff;
+  border: 1px solid #c8d3df;
+  border-radius: 4px;
+  padding: 6px 12px;
+}
+.to-quote {
+  padding: 22px 16px 16px;
+}
+.to-quote button:not(:disabled) {
+  background: #dc2028;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.to-quote button:not(:disabled):hover {
+  background: #b91c23;
+}
+.to-ad {
+  margin: 8px 24px 28px;
+}
+.to-duration-summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #eff0f4;
+  font-size: 14px;
+}
+.to-duration-summary > span {
+  color: #959a9e;
+  font-size: 22px;
+}
+.to-duration-summary button {
+  margin-left: auto;
+  border: 0;
+  background: #fff;
+  color: #62676b;
+  min-width: 32px;
+  min-height: 32px;
+  font-size: 11px;
+}
+.to-participants-ready .to-participants-toggle {
+  min-height: 44px;
+  padding-bottom: 4px;
+  font-size: 14px;
+}
+.to-participants-ready .to-travellers {
+  border-top: 0;
+  padding: 0 14px 16px;
+}
+.to-participants-ready .to-counter {
+  min-height: 58px;
+  padding: 8px 0;
+  gap: 10px;
+}
+.to-participants-ready .to-counter strong {
+  font-size: 13px;
+}
+.to-participants-ready .to-counter small {
+  font-size: 10px;
+  line-height: 1.4;
+  color: #737373;
+}
+.to-participants-ready .to-counter > div {
+  padding-right: 10px;
+}
+.to-participants-ready .to-counter button {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #29363d;
+  color: #fff;
+  font-size: 19px;
+  line-height: 1;
+  padding: 0;
+}
+.to-participants-ready .to-counter button:disabled {
+  background: #d7d7d7;
+  opacity: 1;
+}
+.to-participants-ready .to-counter output {
+  font-size: 13px;
+  min-width: 16px;
+}
+.to-estimate {
+  border-top: 1px solid #eff0f4;
+  text-align: center;
+  padding: 22px 12px 8px;
+}
+.to-estimate p {
+  color: #d80000;
+  font-weight: 600;
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+.to-estimate strong {
+  font-size: 21px;
+  margin-right: 8px;
+}
+.to-estimate small {
+  display: block;
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #737373;
+}
+.to-estimate + .to-quote {
+  padding: 22px 14px 0;
+}
+.to-estimate + .to-quote button:not(:disabled) {
+  background: #2d6dcc;
+  border-radius: 0;
+  font-size: 12px;
+}
+.to-estimate + .to-quote button:not(:disabled):hover {
+  background: #0053af;
+}
+@media (max-width: 900px) {
+  .to-participants-ready .to-counter button {
+    width: 44px;
+    height: 44px;
+  }
+  .to-participants-ready .to-counter strong {
+    font-size: 14px;
+  }
+  .to-participants-ready .to-counter small {
+    font-size: 11px;
+  }
+}
+.to-calendar {
+  margin-top: 24px;
+}
+.to-month-nav {
+  display: flex;
+  height: 45px;
+  position: relative;
+}
+.to-months {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  width: 100%;
+  min-width: 0;
+  padding: 0 24px;
+}
+.to-months button {
+  min-width: 0;
+  border: 1px solid #eff0f4;
+  background: #fff;
+  color: #646b70;
+  padding: 4px 0;
+  font-size: 10px;
+  line-height: 1.4;
+}
+.to-months strong,
+.to-months span {
+  display: block;
+}
+.to-months strong {
+  font-size: 11px;
+}
+.to-months [aria-pressed='true'] {
+  background: #080f36;
+  color: #fff;
+  border-color: #080f36;
+}
+.to-month-arrow {
+  position: absolute;
+  z-index: 1;
+  left: -2px;
+  top: 0;
+  bottom: 0;
+  width: 24px;
+  padding: 0;
+  border: 0;
+  background: #fff;
+  color: #29363d;
+  font-size: 26px;
+}
+.to-month-arrow:last-child {
+  left: auto;
+  right: -2px;
+}
+.to-month-arrow:disabled {
+  color: #b5b9bd;
+}
+.to-dates {
+  height: 268px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.to-date {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  position: relative;
+  min-height: 40px;
+  padding: 2px 6px;
+  margin: 2px 0 0;
+  border: 1px solid #ddd;
+  background: #fff;
+  color: #29363d;
+  text-align: left;
+  gap: 8px;
+}
+.to-date-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 28px;
+  font-size: 9px;
+  line-height: 1.05;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+.to-date-day strong {
+  font-size: 15px;
+  line-height: 1.05;
+}
+.to-date-detail {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 3px;
+  line-height: 1.2;
+}
+.to-date-detail > strong {
+  font-size: 13px;
+  font-weight: 500;
+  color: #d80000;
+  white-space: nowrap;
+}
+.to-date-detail small {
+  font-size: 9px;
+}
+.to-date-detail > span {
+  font-size: 10px;
+  color: #62676b;
+  white-space: nowrap;
+}
+.to-date-detail b {
+  color: #29363d;
+  font-size: 11px;
+}
+.to-best {
+  margin-left: auto;
+  align-self: flex-start;
+  margin-top: 8px;
+  white-space: nowrap;
+  background: #080f36;
+  color: #fff;
+  font-size: 8px;
+  line-height: 1.5;
+  padding: 3px 8px;
+  border-radius: 20px;
+}
+.to-date:hover {
+  background: #f5f9ff;
+  border-color: #2c6ed2;
+}
+.to-date.is-selected {
+  border: 2px solid #0053af;
+  padding: 1px 5px;
+  background: #e8f2ff;
+}
+.to-price-note {
+  font-size: 10px;
+  line-height: 15px;
+  margin: 0;
+  padding: 12px 0 4px;
+}
+.to-price-note > span {
+  font-size: 13px;
+  vertical-align: middle;
+  margin-right: 4px;
+}
+.to-no-dates {
+  margin: 0;
+  padding: 24px 12px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.to-workshop-stop {
+  font-family: Arial, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: right;
+  margin: 38px 10px 0 0;
+  color: #000;
+}
+@media (min-width: 901px) {
+  .to-page .tc-details {
+    min-height: 1100px;
+  }
+}
+@media (min-width: 901px) {
+  .to-choice-page .tc-details {
+    min-height: 930px;
+  }
+}
+@media (max-width: 900px) {
+  .to-sidebar {
+    max-width: 522px;
+  }
+  .to-durations {
+    padding: 20px 16px 28px;
+  }
+  .to-night {
+    min-height: 64px;
+    padding: 8px;
+  }
+  .to-night.is-selected {
+    padding: 7px;
+  }
+  .to-night > strong {
+    font-size: 13px;
+  }
+  .to-night > span[lang] {
+    font-size: 10px;
+  }
+  .to-night-price {
+    font-size: 12px;
+  }
+  .to-night-price small {
+    font-size: 9px;
+  }
+  .to-counter button {
+    width: 44px;
+    height: 44px;
+  }
+  .to-durations h2 {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .to-month-nav {
+    height: 48px;
+  }
+  .to-months button {
+    font-size: 11px;
+  }
+  .to-date {
+    min-height: 52px;
+  }
+  .to-date-day {
+    width: 32px;
+    font-size: 10px;
+  }
+  .to-date-day strong {
+    font-size: 17px;
+  }
+  .to-date-detail > strong {
+    font-size: 14px;
+  }
+  .to-date-detail > span {
+    font-size: 10px;
+  }
+  .to-best {
+    font-size: 8px;
+    padding: 3px 5px;
+  }
+  .to-workshop-stop {
+    margin: 0;
+    text-align: center;
+    font-size: 24px;
+  }
+}
+@media (max-width: 360px) {
+  .to-durations {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .to-night {
+    padding: 6px 4px;
+  }
+  .to-night.is-selected {
+    padding: 5px 3px;
+  }
+  .to-night > strong {
+    font-size: 12px;
+  }
+  .to-night-price {
+    font-size: 11px;
+  }
+}
+@media (forced-colors: active) {
+  .to-night.is-selected {
+    outline: 3px solid Highlight;
+  }
+  .to-night-price {
+    color: CanvasText;
+  }
+}
