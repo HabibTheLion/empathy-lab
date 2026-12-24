@@ -66,6 +66,7 @@ for (const id of ids)
   assert.ok(app.innerHTML.includes(`href="#/experience/${id}"`), `Home card: ${id}`);
 const routes = [
   ...ids.map((id) => `/experience/${id}`),
+  '/auditory/test',
   '/travel',
   '/travel/romantic',
   '/travel/choose',
@@ -103,6 +104,18 @@ for (const routePath of routes) {
     assert.ok(url.pathname.startsWith('/empathy-lab/'), `Project prefix lost: ${url}`);
   }
 }
+location.hash = '#/experience/auditory';
+route();
+assert.match(app.innerHTML, /href="#\/auditory\/test"/);
+assert.doesNotMatch(
+  app.innerHTML,
+  /sharepoint|target="_blank" rel="noopener noreferrer">START USER TEST/,
+);
+location.hash = '#/auditory/test';
+route();
+assert.match(app.innerHTML, /<video[^>]*controls[^>]*autoplay/);
+assert.match(app.innerHTML, /assets\/video\/auditory\/tutorial\.mp4/);
+assert.match(app.innerHTML, /Back to introduction/);
 location.hash = '#/not-a-route';
 route();
 assert.match(app.innerHTML, /Page not found/);

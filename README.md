@@ -68,7 +68,7 @@ experience and are not clinical tests. Preserve intentional workshop barriers
 when changing accessibility behavior. Exercise orders, bookings and payments
 are fictional.
 
-Auditory #1 opens a SharePoint link that may require organizational access.
+Auditory #1 plays the workshop tutorial locally at `#/auditory/test`.
 Tunnel Vision opens Kuula. The Parkinson scenario relies on an external browser
 extension installed and configured separately.
 

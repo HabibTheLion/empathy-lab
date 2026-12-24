@@ -50,3 +50,17 @@ Positioned dialogs use `.dialog-window-positioned`.
 The final video introductions are configured in `src/content/video-introductions.js`.
 They override some older introductions retained in scenario files for compatibility.
 Edit the final configuration to change the introduction shown to users.
+
+## Auditory #1 tutorial
+
+`src/experiences/auditory/scenario.js` exposes `A11Y_AUDITORY.render()` and
+`mount()`. The introduction starts `#/auditory/test` in the same tab. The player
+attempts playback and keeps native controls available if autoplay is blocked.
+The shared `.ev-player` lifecycle pauses playback when leaving or hiding the page.
+
+`assets/video/auditory/tutorial.mp4` is a web-optimized copy of the embedded
+`ppt/media/media2.mp4` from slide 34 of the local presentation
+`Empathy lab 2026 - 8 Use Cases - ExCom.pptx`. It retains the full duration and
+original audio, with H.264 video compression and MP4 fast-start metadata.
+No captions or replacement soundtrack have been generated. Keep the original
+presentation in the local archive; do not commit its large source video.

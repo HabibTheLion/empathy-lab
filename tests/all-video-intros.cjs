@@ -13,7 +13,7 @@ for (const file of [
 const expected = [
   ['motricity', 'Ava', '#/travel'],
   ['visual', 'Andrew', '#/shop'],
-  ['auditory', 'Emma', null],
+  ['auditory', 'Emma', '#/auditory/test'],
   ['challenge', 'Brian', null],
   ['dyslexia', 'Ava', '#/dyslexia/test'],
   ['vision2', 'Andrew', '#/vision2/test'],

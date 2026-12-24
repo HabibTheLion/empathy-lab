@@ -311,6 +311,8 @@
                         ? auditoryIntro(e)
                         : intro(e)
         : notFound();
+    } else if (parts[0] === 'auditory') {
+      html = parts[1] === 'test' ? window.A11Y_AUDITORY.render() : notFound();
     } else if (parts[0] === 'excom') {
       html = ['test', 'questions', 'complete'].includes(parts[1])
         ? window.A11Y_EXCOM.render(parts[1])
@@ -470,6 +472,11 @@
     if (parts[0] === 'experience' && window.A11Y_VIDEO_INTROS?.[parts[1]]) {
       document.body.className = 'dyslexia-mode experience-video-mode';
       document.documentElement.lang = 'en-US';
+    }
+    if (parts[0] === 'auditory' && parts[1] === 'test') {
+      document.body.className = 'dyslexia-mode experience-video-mode';
+      document.title = 'Auditory tutorial — A11y Empathy Lab';
+      window.A11Y_AUDITORY.mount();
     }
     const heading = app.querySelector('main h1');
     if (heading) {
